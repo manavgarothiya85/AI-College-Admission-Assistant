@@ -1,0 +1,48 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "how are you",
+        "is anyone there",
+        "hello assistant"
+      ],
+      "responses": [
+        "Hello! Welcome to the AI College Admission Assistant. How can I help you?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "talk to you later",
+        "exit",
+        "quit"
+      ],
+      "responses": [
+        "Goodbye! Best wishes for your admission."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thank you so much",
+        "that's helpful",
+        "great help",
+        "appreciate it"
+      ],
+      "responses": [
+        "You're welcome! Feel free to ask more questions."
+      ]
+    }
+  ]
+}

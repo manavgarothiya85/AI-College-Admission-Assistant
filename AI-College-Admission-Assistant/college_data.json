@@ -1,0 +1,53 @@
+{
+  "college_name": "ABC College of Technology",
+  "courses": {
+    "B.Tech": {
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics",
+      "minimum_percentage": 50,
+      "fees": "Demo: ₹80,000 per year"
+    },
+    "MCA": {
+      "duration": "2 years",
+      "eligibility": "Graduation with Mathematics",
+      "fees": "Demo: ₹60,000 per year"
+    },
+    "MBA": {
+      "duration": "2 years",
+      "eligibility": "Graduation in any discipline",
+      "fees": "Demo: ₹90,000 per year"
+    }
+  },
+  "admission_process": [
+    "Choose your desired course",
+    "Check eligibility",
+    "Fill out the application form",
+    "Upload required documents",
+    "Pay the application fee",
+    "Wait for admission confirmation"
+  ],
+  "documents": [
+    "10th marksheet",
+    "12th marksheet",
+    "Graduation marksheet (if applicable)",
+    "Aadhaar card",
+    "Passport size photograph",
+    "Transfer certificate"
+  ],
+  "scholarships": "Scholarships may be available for eligible students. Contact the admission office for details.",
+  "hostel": "Hostel facilities are subject to availability.",
+  "placements": "Placement information is available from the college placement office.",
+  "entrance_exam": "Entrance examination requirements depend on the selected course. Please contact the admission office for confirmation.",
+  "payment_methods": [
+    "Online payment",
+    "Debit card",
+    "Credit card",
+    "Bank transfer"
+  ],
+  "refund_policy": "Fee refund requests are subject to the college refund policy and applicable admission rules. Contact the admission office for details.",
+  "admission_deadline": "The admission deadline has not been announced in this demo project. Contact the admission office for updated dates.",
+  "contact": {
+    "email": "admissions@example.com",
+    "phone": "+91-0000000000"
+  }
+}
